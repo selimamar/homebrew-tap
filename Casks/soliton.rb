@@ -1,6 +1,6 @@
 cask "soliton" do
-  version "0.4.4"
-  sha256 "d67a72a706aaa721e25361833c805acbe0b477af75417fdc6e929d53cdf633be"
+  version "0.4.5"
+  sha256 "bf1eff24f5d1622e31d1f72cb679e87c332446e325398606dbec025a4fda755f"
 
   url "https://github.com/selimamar/soliton/releases/download/v#{version}/Soliton-#{version}.zip"
   name "Soliton"
